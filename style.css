@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #4ccf4c;
+    background: radial-gradient(circle, rgba(76, 207, 76, 1) 5%, rgba(66, 60, 60, 1) 70%);
+}
+.main-container{
+    max-width: 1400px;
+    margin: auto;
+}
+header{
+    height: 6rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+}
+.nav-logo{
+    height: 6rem;
+}
+nav > ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+nav > ul > li > a { 
+    color: green;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+.nav-btn{
+    color: white;
+    border: none;
+    border-radius: 0.4rem;
+    background-color: green;
+    padding: 0.5rem 0.8rem;
+    margin-right: 1rem;
+}
+.hamburger-icon{
+    display: none;
+}
+
+
+.digital-container{
+    height: 32rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#clock{
+    font-size: 3.2rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media(max-width:768px){
+    nav > ul{
+        flex-direction: column;
+        position: absolute;
+        left: 0;
+        right: 0;
+        text-align: center;
+        background-color: black;
+        margin: auto;
+        margin-top: 3rem;
+        overflow: hidden;
+    }
+    #menuList{
+        transition: all 0.6s;
+    }
+    .hamburger-icon{
+        display: block;
+        font-size: 1.8rem;
+        color: green;
+        margin-right: 0.5rem;
+    }
+    .nav-btn{
+        display: none;
+    }
+}
